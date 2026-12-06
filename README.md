@@ -6,7 +6,7 @@ CLI Python **zero-dependency** yang merangkum aktivitas commit suatu repo jadi l
 
 ## Instalasi
 
-Butuh Python 3.9+ dan `git` di PATH. Tanpa pip:
+Butuh Python 3.10+ dan `git` di PATH (diuji di CI untuk 3.11–3.13). Tanpa pip:
 
 ```bash
 git clone https://github.com/KyraNova/commitbeat.git

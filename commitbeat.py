@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# language: Python 3.9+, file: commitbeat.py, runtime: CLI, platform: Linux/macOS/Windows
+# language: Python 3.10+, file: commitbeat.py, runtime: CLI, platform: Linux/macOS/Windows
 # dependensi: stdlib saja (argparse, subprocess, collections, datetime); git harus ada di PATH.
 # *git log --pretty=format:%x1f dipakai sebagai pemisah field; subjek commit boleh mengandung | aman.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# language: Python 3.9+, file: test_commitbeat.py, test: unittest, stdlib saja.
+# language: Python 3.10+, file: test_commitbeat.py, test: unittest, stdlib saja.
 # *setiap test membuat repo git tempel sendiri dengan identitas & tanggal commit dikunci,
 #  jadi hasil deterministik dan tidak menyentuh repo asli manapun.
 
