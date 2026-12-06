@@ -131,6 +131,7 @@ def main(argv: list[str]) -> int:
     if not args.repo.is_dir():
         print(f"bukan direktori: {args.repo}", file=sys.stderr)
         return 2
+    args.repo = args.repo.resolve()  # Path(".").name kosong; resolve agar nama repo tampil
 
     try:
         data = collect(args.repo, args.days, args.author)
