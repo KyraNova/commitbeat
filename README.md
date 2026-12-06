@@ -1,6 +1,6 @@
 # Commitbeat
 
-[![CI](https://github.com/OWNER/commitbeat/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/commitbeat/actions/workflows/ci.yml)
+[![CI](https://github.com/KyraNova/commitbeat/actions/workflows/ci.yml/badge.svg)](https://github.com/KyraNova/commitbeat/actions/workflows/ci.yml)
 
 CLI Python **zero-dependency** yang merangkum aktivitas commit suatu repo jadi laporan Markdown: kontribusi per hari, kontributor, file paling tersentuh, dan commit terakhir.
 
@@ -9,7 +9,7 @@ CLI Python **zero-dependency** yang merangkum aktivitas commit suatu repo jadi l
 Butuh Python 3.9+ dan `git` di PATH. Tanpa pip:
 
 ```bash
-git clone https://github.com/OWNER/commitbeat.git
+git clone https://github.com/KyraNova/commitbeat.git
 cd commitbeat
 python3 commitbeat.py --help
 ```
